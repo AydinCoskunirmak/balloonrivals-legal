@@ -13,13 +13,15 @@ Chính sách quyền riêng tư này giải thích những thông tin mà trò c
 
 **Dữ liệu trò chơi.** Số dư xu và lịch sử giao dịch của bạn, các trận đấu đã chơi, số trận thắng và thứ hạng trên bảng xếp hạng, việc sử dụng joker, danh sách bạn bè và lời mời kết bạn, cũng như lời mời vào phòng riêng.
 
-**Giao dịch mua.** Khi bạn mua xu, giao dịch mua được Apple xử lý. Chúng tôi nhận được một bản ghi giao dịch có chữ ký từ Apple (sản phẩm, mã giao dịch, ngày) để xác minh giao dịch mua và cộng xu vào tài khoản của bạn. Chúng tôi không bao giờ nhận hoặc lưu trữ thông tin thẻ thanh toán của bạn.
+**Giao dịch mua.** Khi bạn mua xu, giao dịch mua được Apple (App Store) hoặc Google (Google Play) xử lý, tùy theo thiết bị của bạn. Chúng tôi nhận được một bản ghi giao dịch từ cửa hàng (sản phẩm, mã giao dịch hoặc mã đơn hàng, ngày) để xác minh giao dịch mua và cộng xu vào tài khoản của bạn. Chúng tôi không bao giờ nhận hoặc lưu trữ thông tin thẻ thanh toán của bạn.
 
 **Trò chuyện.** Tính năng trò chuyện trong trò chơi chỉ giới hạn ở các cụm từ soạn sẵn và biểu tượng cảm xúc (emoji). Tin nhắn được chuyển đến đối thủ của bạn trong trận đấu và không được lưu trữ.
 
 **Dữ liệu kỹ thuật.** Máy chủ của chúng tôi xử lý địa chỉ IP và dữ liệu kết nối của bạn để vận hành Trò chơi, đồng thời lưu giữ nhật ký kỹ thuật ngắn hạn nhằm bảo đảm an ninh cho dịch vụ và khắc phục sự cố. Nếu bạn bật thông báo, chúng tôi có thể lưu trữ mã thông báo đẩy (push notification token).
 
-**Quảng cáo.** Trò chơi cung cấp quảng cáo có thưởng không bắt buộc thông qua Google AdMob. Google có thể thu thập mã định danh quảng cáo trên thiết bị của bạn (chỉ khi bạn cho phép theo dõi trên iOS), địa chỉ IP, vị trí gần đúng và dữ liệu tương tác quảng cáo để hiển thị và đo lường quảng cáo. Xem chính sách của Google tại https://policies.google.com/technologies/ads.
+**Quảng cáo.** Trò chơi cung cấp quảng cáo có thưởng không bắt buộc thông qua Google AdMob. Google có thể thu thập mã định danh quảng cáo trên thiết bị của bạn (chỉ khi bạn cho phép theo dõi trên iOS), địa chỉ IP, vị trí gần đúng và dữ liệu tương tác quảng cáo để hiển thị và đo lường quảng cáo. Xem chính sách của Google tại https://policies.google.com/technologies/ads. Trên Android, bạn có thể đặt lại hoặc xóa mã quảng cáo của mình bất cứ lúc nào trong phần cài đặt thiết bị.
+
+**Phân tích.** Chúng tôi sử dụng Google Firebase Analytics để hiểu cách Trò chơi được sử dụng (ví dụ: số trận đã chơi, màn hình đã xem, tính năng đã dùng và phiên bản ứng dụng) và để cải thiện Trò chơi. Dữ liệu này được liên kết với một mã người dùng ngẫu nhiên trong trò chơi, không liên kết với tên hoặc địa chỉ email của bạn.
 
 Chúng tôi không cố ý thu thập bất kỳ dữ liệu cá nhân nhạy cảm nào.
 
@@ -45,6 +47,7 @@ Chúng tôi chỉ chia sẻ dữ liệu với các nhà cung cấp dịch vụ g
 - **Hetzner Online GmbH** – lưu trữ máy chủ tại Liên minh châu Âu (Phần Lan).
 - **Apple** – phân phối ứng dụng, giao dịch mua và Sign in with Apple.
 - **Google (AdMob)** – quảng cáo có thưởng.
+- **Google (Firebase, Google Play)** – phân tích sử dụng (Firebase Analytics), cùng với phân phối ứng dụng và giao dịch mua trên Android (Google Play).
 
 Người chơi khác có thể xem tên hiển thị, ảnh đại diện, kết quả trận đấu và vị trí trên bảng xếp hạng của bạn. Chúng tôi có thể tiết lộ thông tin nếu pháp luật yêu cầu hoặc để bảo vệ quyền và sự an toàn của người chơi.
 

@@ -13,13 +13,15 @@ Diese Datenschutzerklärung erläutert, welche Informationen das Mobilspiel Ball
 
 **Spieldaten.** Ihr Münzguthaben und Ihr Transaktionsverlauf, gespielte Matches, Siege und Ranglistenplatzierungen, die Nutzung von Jokern, Ihre Freundesliste und Freundschaftsanfragen sowie Einladungen in private Räume.
 
-**Käufe.** Wenn Sie Münzen kaufen, wird der Kauf von Apple abgewickelt. Wir erhalten von Apple einen signierten Transaktionsdatensatz (Produkt, Transaktions-ID, Datum), um den Kauf zu verifizieren und Ihrem Konto die Münzen gutzuschreiben. Ihre Zahlungskartendaten erhalten oder speichern wir zu keinem Zeitpunkt.
+**Käufe.** Wenn Sie Münzen kaufen, wird der Kauf je nach Gerät von Apple (App Store) oder Google (Google Play) abgewickelt. Wir erhalten vom Store einen Transaktionsdatensatz (Produkt, Transaktions- bzw. Bestellnummer, Datum), um den Kauf zu überprüfen und Ihrem Konto die Münzen gutzuschreiben. Ihre Zahlungskartendaten erhalten oder speichern wir niemals.
 
 **Chat.** Der Chat im Spiel ist auf vordefinierte Sätze und Emojis beschränkt. Nachrichten werden während eines Matches an Ihren Gegner übermittelt und nicht gespeichert.
 
 **Technische Daten.** Unsere Server verarbeiten Ihre IP-Adresse und Verbindungsdaten, um das Spiel zu betreiben, und speichern kurzfristig technische Protokolle, um den Dienst sicher zu halten und Probleme zu beheben. Wenn Sie Benachrichtigungen aktivieren, können wir ein Push-Benachrichtigungstoken speichern.
 
-**Werbung.** Das Spiel bietet optionale Werbung mit Belohnung über Google AdMob an. Google kann die Werbe-ID Ihres Geräts (nur wenn Sie unter iOS Tracking erlauben), Ihre IP-Adresse, Ihren ungefähren Standort und Daten zur Interaktion mit Anzeigen erheben, um Anzeigen auszuspielen und zu messen. Siehe die Richtlinie von Google unter https://policies.google.com/technologies/ads.
+**Werbung.** Das Spiel bietet optionale Werbung mit Belohnung über Google AdMob an. Google kann die Werbe-ID Ihres Geräts (nur wenn Sie unter iOS Tracking erlauben), Ihre IP-Adresse, Ihren ungefähren Standort und Daten zur Interaktion mit Anzeigen erheben, um Anzeigen auszuspielen und zu messen. Siehe die Richtlinie von Google unter https://policies.google.com/technologies/ads. Unter Android können Sie Ihre Werbe-ID jederzeit in den Geräteeinstellungen zurücksetzen oder löschen.
+
+**Analyse.** Wir verwenden Google Firebase Analytics, um zu verstehen, wie das Spiel genutzt wird (zum Beispiel gespielte Matches, aufgerufene Bildschirme, genutzte Funktionen und App-Version), und um es zu verbessern. Diese Daten sind mit einer zufälligen spielinternen Nutzer-ID verknüpft, nicht mit Ihrem Namen oder Ihrer E-Mail-Adresse.
 
 Wir erheben nicht wissentlich sensible personenbezogene Daten.
 
@@ -45,6 +47,7 @@ Wir geben Daten nur an Dienstleister weiter, die uns beim Betrieb des Spiels unt
 - **Hetzner Online GmbH** – Server-Hosting in der Europäischen Union (Finnland).
 - **Apple** – App-Vertrieb, Käufe und „Mit Apple anmelden“ (Sign in with Apple).
 - **Google (AdMob)** – Werbung mit Belohnung.
+- **Google (Firebase, Google Play)** – Nutzungsanalyse (Firebase Analytics) sowie App-Vertrieb und Käufe unter Android (Google Play).
 
 Andere Spieler können Ihren Anzeigenamen, Ihren Avatar, Ihre Matchergebnisse und Ihre Ranglistenposition sehen. Wir können Informationen offenlegen, wenn dies gesetzlich vorgeschrieben ist oder um die Rechte und die Sicherheit unserer Spieler zu schützen.
 

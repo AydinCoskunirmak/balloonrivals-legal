@@ -1,6 +1,6 @@
 # Balloon Rivals – Legal
 
-Privacy Policy and Terms of Use for the Balloon Rivals iOS game, published with GitHub Pages.
+Privacy Policy and Terms of Use for the Balloon Rivals game (iOS and Android), published with GitHub Pages.
 
 - Privacy: `/privacy/` (`/privacy/<lang>/`)
 - Terms: `/terms/` (`/terms/<lang>/`)

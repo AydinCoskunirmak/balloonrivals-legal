@@ -13,13 +13,15 @@ Esta Política de Privacidade explica quais informações o jogo para dispositiv
 
 **Dados de jogo.** Seu saldo de moedas e histórico de transações, partidas jogadas, vitórias e posições nos rankings, uso de curingas, lista de amigos e solicitações de amizade, e convites para salas privadas.
 
-**Compras.** Quando você compra moedas, a compra é processada pela Apple. Recebemos da Apple um registro de transação assinado (produto, ID da transação, data) para verificar a compra e adicionar as moedas à sua conta. Nunca recebemos nem armazenamos os dados do seu cartão de pagamento.
+**Compras.** Quando você compra moedas, a compra é processada pela Apple (App Store) ou pelo Google (Google Play), conforme o seu dispositivo. Recebemos da loja um registro da transação (produto, ID da transação ou do pedido, data) para verificar a compra e adicionar as moedas à sua conta. Nunca recebemos nem armazenamos os dados do seu cartão de pagamento.
 
 **Chat.** O chat do Jogo é limitado a frases predefinidas e emojis. As mensagens são transmitidas ao seu adversário durante a partida e não são armazenadas.
 
 **Dados técnicos.** Nossos servidores tratam seu endereço IP e dados de conexão para executar o Jogo e mantêm registros técnicos de curto prazo para manter o serviço seguro e corrigir problemas. Se você ativar as notificações, poderemos armazenar um token de notificação push.
 
-**Publicidade.** O Jogo oferece anúncios com recompensa opcionais por meio do Google AdMob. O Google pode coletar o identificador de publicidade do seu dispositivo (somente se você permitir o rastreamento no iOS), o endereço IP, a localização aproximada e dados de interação com anúncios para exibir e mensurar anúncios. Consulte a política do Google em https://policies.google.com/technologies/ads.
+**Publicidade.** O Jogo oferece anúncios com recompensa opcionais por meio do Google AdMob. O Google pode coletar o identificador de publicidade do seu dispositivo (somente se você permitir o rastreamento no iOS), o endereço IP, a localização aproximada e dados de interação com anúncios para exibir e mensurar anúncios. Consulte a política do Google em https://policies.google.com/technologies/ads. No Android, você pode redefinir ou excluir seu ID de publicidade a qualquer momento nas configurações do dispositivo.
+
+**Análises.** Usamos o Google Firebase Analytics para entender como o Jogo é usado (por exemplo, partidas jogadas, telas visualizadas, recursos usados e versão do aplicativo) e para melhorá-lo. Esses dados são vinculados a um ID de usuário aleatório do jogo, e não ao seu nome ou endereço de e-mail.
 
 Não coletamos intencionalmente quaisquer dados pessoais sensíveis.
 
@@ -45,6 +47,7 @@ Compartilhamos dados somente com prestadores de serviços que nos ajudam a opera
 - **Hetzner Online GmbH** – hospedagem de servidores na União Europeia (Finlândia).
 - **Apple** – distribuição do aplicativo, compras e Sign in with Apple.
 - **Google (AdMob)** – publicidade com recompensa.
+- **Google (Firebase, Google Play)** – análise de uso (Firebase Analytics), além de distribuição do aplicativo e compras no Android (Google Play).
 
 Outros jogadores podem ver seu nome de exibição, avatar, resultados de partidas e posição nos rankings. Poderemos divulgar informações se exigido por lei ou para proteger os direitos e a segurança de nossos jogadores.
 

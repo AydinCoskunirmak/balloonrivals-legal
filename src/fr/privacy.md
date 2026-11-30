@@ -13,13 +13,15 @@ La présente Politique de confidentialité explique quelles informations le jeu 
 
 **Données de jeu.** Votre solde de pièces et l'historique de vos transactions, les parties jouées, vos victoires et vos classements, l'utilisation des jokers, votre liste d'amis et vos demandes d'amis, ainsi que les invitations à des salons privés.
 
-**Achats.** Lorsque vous achetez des pièces, l'achat est traité par Apple. Nous recevons d'Apple un enregistrement de transaction signé (produit, identifiant de transaction, date) afin de vérifier l'achat et de créditer les pièces sur votre compte. Nous ne recevons ni ne conservons jamais les données de votre carte de paiement.
+**Achats.** Lorsque vous achetez des pièces, l'achat est traité par Apple (App Store) ou Google (Google Play), selon votre appareil. Nous recevons de la boutique un enregistrement de transaction (produit, identifiant de transaction ou de commande, date) afin de vérifier l'achat et d'ajouter les pièces à votre compte. Nous ne recevons ni ne conservons jamais les données de votre carte de paiement.
 
 **Chat.** Le chat en jeu est limité à des phrases prédéfinies et à des emojis. Les messages sont transmis à votre adversaire pendant une partie et ne sont pas conservés.
 
 **Données techniques.** Nos serveurs traitent votre adresse IP et vos données de connexion pour faire fonctionner le Jeu, et conservent des journaux techniques pendant une courte durée afin d'assurer la sécurité du service et de résoudre les problèmes. Si vous activez les notifications, nous pouvons conserver un jeton de notification push.
 
-**Publicité.** Le Jeu propose des publicités récompensées facultatives via Google AdMob. Google peut collecter l'identifiant publicitaire de votre appareil (uniquement si vous autorisez le suivi sur iOS), votre adresse IP, votre localisation approximative et des données d'interaction avec les publicités afin de diffuser et de mesurer les publicités. Consultez la politique de Google à l'adresse https://policies.google.com/technologies/ads.
+**Publicité.** Le Jeu propose des publicités récompensées facultatives via Google AdMob. Google peut collecter l'identifiant publicitaire de votre appareil (uniquement si vous autorisez le suivi sur iOS), votre adresse IP, votre localisation approximative et des données d'interaction avec les publicités afin de diffuser et de mesurer les publicités. Consultez la politique de Google à l'adresse https://policies.google.com/technologies/ads. Sur Android, vous pouvez réinitialiser ou supprimer votre identifiant publicitaire à tout moment dans les réglages de votre appareil.
+
+**Statistiques.** Nous utilisons Google Firebase Analytics pour comprendre comment le Jeu est utilisé (par exemple, parties jouées, écrans consultés, fonctionnalités utilisées et version de l'application) et pour l'améliorer. Ces données sont associées à un identifiant de joueur aléatoire, et non à votre nom ou à votre adresse e-mail.
 
 Nous ne collectons pas sciemment de données personnelles sensibles.
 
@@ -45,6 +47,7 @@ Nous ne partageons des données qu'avec des prestataires de services qui nous ai
 - **Hetzner Online GmbH** – hébergement des serveurs dans l'Union européenne (Finlande).
 - **Apple** – distribution de l'application, achats et fonctionnalité « Se connecter avec Apple » (Sign in with Apple).
 - **Google (AdMob)** – publicité récompensée.
+- **Google (Firebase, Google Play)** – statistiques d'utilisation (Firebase Analytics), ainsi que distribution de l'application et achats sur Android (Google Play).
 
 Les autres joueurs peuvent voir votre nom d'affichage, votre avatar, vos résultats de parties et votre position au classement. Nous pouvons divulguer des informations si la loi l'exige ou afin de protéger les droits et la sécurité de nos joueurs.
 

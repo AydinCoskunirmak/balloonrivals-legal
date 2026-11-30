@@ -13,13 +13,15 @@ This Privacy Policy explains what information the Balloon Rivals mobile game ("t
 
 **Game data.** Your coin balance and transaction history, matches played, wins and leaderboard rankings, joker use, friends list and friend requests, and private room invitations.
 
-**Purchases.** When you buy coins, the purchase is processed by Apple. We receive a signed transaction record from Apple (product, transaction ID, date) to verify the purchase and add coins to your account. We never receive or store your payment card details.
+**Purchases.** When you buy coins, the purchase is processed by Apple (App Store) or Google (Google Play), depending on your device. We receive a transaction record from the store (product, transaction or order ID, date) to verify the purchase and add coins to your account. We never receive or store your payment card details.
 
 **Chat.** In-game chat is limited to preset phrases and emoji. Messages are passed to your opponent during a match and are not stored.
 
 **Technical data.** Our servers process your IP address and connection data to run the Game, and keep short-term technical logs to keep the service secure and fix problems. If you enable notifications, we may store a push notification token.
 
-**Advertising.** The Game offers optional rewarded ads through Google AdMob. Google may collect your device's advertising identifier (only if you allow tracking on iOS), IP address, approximate location and ad interaction data to show and measure ads. See Google's policy at https://policies.google.com/technologies/ads.
+**Advertising.** The Game offers optional rewarded ads through Google AdMob. Google may collect your device's advertising identifier (only if you allow tracking on iOS), IP address, approximate location and ad interaction data to show and measure ads. See Google's policy at https://policies.google.com/technologies/ads. On Android, you can reset or delete your advertising ID at any time in your device settings.
+
+**Analytics.** We use Google Firebase Analytics to understand how the Game is used (for example, matches played, screens viewed, features used and app version) and to improve it. This data is linked to a random in-game user ID, not to your name or email address.
 
 We do not knowingly collect any sensitive personal data.
 
@@ -45,6 +47,7 @@ We share data only with service providers that help us run the Game:
 - **Hetzner Online GmbH** – server hosting in the European Union (Finland).
 - **Apple** – app distribution, purchases and Sign in with Apple.
 - **Google (AdMob)** – rewarded advertising.
+- **Google (Firebase, Google Play)** – usage analytics (Firebase Analytics), and app distribution and purchases on Android (Google Play).
 
 Other players can see your display name, avatar, match results and leaderboard position. We may disclose information if required by law or to protect the rights and safety of our players.
 

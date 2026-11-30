@@ -13,13 +13,15 @@ Kebijakan Privasi ini menjelaskan informasi apa yang dikumpulkan oleh gim selule
 
 **Data gim.** Saldo koin dan riwayat transaksi Anda, pertandingan yang dimainkan, kemenangan dan peringkat papan peringkat, penggunaan joker, daftar teman dan permintaan pertemanan, serta undangan ruang privat.
 
-**Pembelian.** Saat Anda membeli koin, pembelian tersebut diproses oleh Apple. Kami menerima catatan transaksi bertanda tangan dari Apple (produk, ID transaksi, tanggal) untuk memverifikasi pembelian dan menambahkan koin ke akun Anda. Kami tidak pernah menerima atau menyimpan detail kartu pembayaran Anda.
+**Pembelian.** Saat Anda membeli koin, pembelian diproses oleh Apple (App Store) atau Google (Google Play), tergantung perangkat Anda. Kami menerima catatan transaksi dari toko aplikasi (produk, ID transaksi atau pesanan, tanggal) untuk memverifikasi pembelian dan menambahkan koin ke akun Anda. Kami tidak pernah menerima atau menyimpan detail kartu pembayaran Anda.
 
 **Obrolan.** Obrolan dalam gim terbatas pada frasa yang telah ditentukan dan emoji. Pesan diteruskan kepada lawan Anda selama pertandingan dan tidak disimpan.
 
 **Data teknis.** Server kami memproses alamat IP dan data koneksi Anda untuk menjalankan Gim, serta menyimpan log teknis jangka pendek untuk menjaga keamanan layanan dan memperbaiki masalah. Jika Anda mengaktifkan notifikasi, kami dapat menyimpan token notifikasi push.
 
-**Iklan.** Gim menyediakan iklan berhadiah opsional melalui Google AdMob. Google dapat mengumpulkan pengenal iklan perangkat Anda (hanya jika Anda mengizinkan pelacakan di iOS), alamat IP, perkiraan lokasi, dan data interaksi iklan untuk menampilkan dan mengukur iklan. Lihat kebijakan Google di https://policies.google.com/technologies/ads.
+**Iklan.** Gim menyediakan iklan berhadiah opsional melalui Google AdMob. Google dapat mengumpulkan pengenal iklan perangkat Anda (hanya jika Anda mengizinkan pelacakan di iOS), alamat IP, perkiraan lokasi, dan data interaksi iklan untuk menampilkan dan mengukur iklan. Lihat kebijakan Google di https://policies.google.com/technologies/ads. Di Android, Anda dapat mereset atau menghapus ID iklan Anda kapan saja di pengaturan perangkat.
+
+**Analitik.** Kami menggunakan Google Firebase Analytics untuk memahami cara Gim digunakan (misalnya pertandingan yang dimainkan, layar yang dilihat, fitur yang digunakan, dan versi aplikasi) serta untuk meningkatkannya. Data ini dikaitkan dengan ID pengguna acak di dalam gim, bukan dengan nama atau alamat email Anda.
 
 Kami tidak secara sengaja mengumpulkan data pribadi yang sensitif.
 
@@ -45,6 +47,7 @@ Kami hanya membagikan data kepada penyedia layanan yang membantu kami menjalanka
 - **Hetzner Online GmbH** – hosting server di Uni Eropa (Finlandia).
 - **Apple** – distribusi aplikasi, pembelian, dan Sign in with Apple.
 - **Google (AdMob)** – iklan berhadiah.
+- **Google (Firebase, Google Play)** – analitik penggunaan (Firebase Analytics), serta distribusi aplikasi dan pembelian di Android (Google Play).
 
 Pemain lain dapat melihat nama tampilan, avatar, hasil pertandingan, dan posisi papan peringkat Anda. Kami dapat mengungkapkan informasi apabila diwajibkan oleh hukum atau untuk melindungi hak dan keselamatan para pemain kami.
 

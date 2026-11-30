@@ -13,13 +13,15 @@ Bu Gizlilik Politikası, Balloon Rivals mobil oyununun ("Oyun", "biz") hangi bil
 
 **Oyun verileri.** Jeton bakiyeniz ve işlem geçmişiniz, oynadığınız maçlar, galibiyetleriniz ve sıralama tablosundaki dereceleriniz, joker kullanımınız, arkadaş listeniz ve arkadaşlık istekleriniz ile özel oda davetleriniz.
 
-**Satın almalar.** Jeton satın aldığınızda ödeme işlemi Apple tarafından gerçekleştirilir. Satın alma işlemini doğrulamak ve jetonları hesabınıza eklemek için Apple'dan imzalı bir işlem kaydı (ürün, işlem kimliği, tarih) alırız. Ödeme kartı bilgilerinizi hiçbir zaman almaz veya saklamayız.
+**Satın almalar.** Jeton satın aldığınızda ödeme işlemi, cihazınıza göre Apple (App Store) veya Google (Google Play) tarafından gerçekleştirilir. Satın alma işlemini doğrulamak ve jetonları hesabınıza eklemek için mağazadan bir işlem kaydı (ürün, işlem veya sipariş numarası, tarih) alırız. Ödeme kartı bilgilerinizi hiçbir zaman almayız ve saklamayız.
 
 **Sohbet.** Oyun içi sohbet, önceden belirlenmiş ifadeler ve emojilerle sınırlıdır. Mesajlar maç sırasında rakibinize iletilir ve saklanmaz.
 
 **Teknik veriler.** Sunucularımız, Oyunu çalıştırmak için IP adresinizi ve bağlantı verilerinizi işler; hizmetin güvenliğini sağlamak ve sorunları gidermek için kısa süreli teknik kayıtlar tutar. Bildirimleri etkinleştirirseniz, bir anlık bildirim (push) belirteci saklayabiliriz.
 
-**Reklamlar.** Oyun, Google AdMob aracılığıyla isteğe bağlı ödüllü reklamlar sunar. Google, reklamları göstermek ve ölçmek amacıyla cihazınızın reklam tanımlayıcısını (yalnızca iOS'ta izlemeye izin vermeniz halinde), IP adresinizi, yaklaşık konumunuzu ve reklam etkileşim verilerinizi toplayabilir. Google'ın politikası için bkz. https://policies.google.com/technologies/ads.
+**Reklamlar.** Oyun, Google AdMob aracılığıyla isteğe bağlı ödüllü reklamlar sunar. Google, reklamları göstermek ve ölçmek amacıyla cihazınızın reklam tanımlayıcısını (yalnızca iOS'ta izlemeye izin vermeniz halinde), IP adresinizi, yaklaşık konumunuzu ve reklam etkileşim verilerinizi toplayabilir. Google'ın politikası için bkz. https://policies.google.com/technologies/ads. Android'de reklam kimliğinizi istediğiniz zaman cihaz ayarlarından sıfırlayabilir veya silebilirsiniz.
+
+**Analiz.** Oyunun nasıl kullanıldığını anlamak ve geliştirmek için Google Firebase Analytics kullanırız (örneğin oynanan maçlar, görüntülenen ekranlar, kullanılan özellikler ve uygulama sürümü). Bu veriler adınız veya e-posta adresinizle değil, rastgele bir oyun içi kullanıcı kimliğiyle ilişkilendirilir.
 
 Bilerek herhangi bir hassas kişisel veri toplamayız.
 
@@ -45,6 +47,7 @@ Verileri yalnızca Oyunu işletmemize yardımcı olan hizmet sağlayıcılarla p
 - **Hetzner Online GmbH** – Avrupa Birliği'nde (Finlandiya) sunucu barındırma.
 - **Apple** – uygulama dağıtımı, satın almalar ve Apple ile Giriş Yap (Sign in with Apple).
 - **Google (AdMob)** – ödüllü reklamcılık.
+- **Google (Firebase, Google Play)** – kullanım analizi (Firebase Analytics) ile Android'de uygulama dağıtımı ve satın almalar (Google Play).
 
 Diğer oyuncular görünen adınızı, avatarınızı, maç sonuçlarınızı ve sıralama tablosundaki yerinizi görebilir. Kanunen gerekli olması halinde veya oyuncularımızın haklarını ve güvenliğini korumak amacıyla bilgileri açıklayabiliriz.
 
